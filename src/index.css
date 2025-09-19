@@ -1,0 +1,19 @@
+@import "tailwindcss";
+/* DaisyUI plugin should be configured in tailwind.config.js, not here */
+@font-face {
+  font-family: 'Jacquard';
+  src: url('/fonts/Jacquard.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Island Moments';
+  src: url('/fonts/IslandMoments.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* :root{
+  background-color: linear-gradient(to right, #ffecd2 0%, #fcb69f 100%);
+} */
